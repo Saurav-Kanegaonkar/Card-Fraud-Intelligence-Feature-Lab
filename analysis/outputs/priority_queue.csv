@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+FRA006,Fraud feature 6,Growth,94.11,48.7,80.7,808193
+FRA018,Fraud feature 18,Growth,92.24,49.5,79.5,770175
+FRA005,Fraud feature 5,Core,92.19,50.5,82.0,772052
+FRA010,Fraud feature 10,Strategic,91.32,50.1,78.9,749069
+FRA004,Fraud feature 4,Watch,90.99,51.5,81.0,741623
+FRA019,Fraud feature 19,Watch,88.33,49.7,83.4,730707
+FRA001,Fraud feature 1,Strategic,87.51,50.1,80.9,704864
+FRA036,Fraud feature 36,Core,87.28,48.8,82.2,718294
+FRA016,Fraud feature 16,Watch,86.94,52.6,80.1,671265
+FRA029,Fraud feature 29,Core,85.44,51.9,81.0,660145
+FRA030,Fraud feature 30,Strategic,84.55,48.0,81.3,683798
+FRA024,Fraud feature 24,Watch,82.38,53.2,80.6,604666
+FRA022,Fraud feature 22,Watch,82.07,50.4,81.1,626639
+FRA021,Fraud feature 21,Core,80.93,55.4,82.2,572313
+FRA013,Fraud feature 13,Watch,80.88,50.2,82.4,617691
+FRA027,Fraud feature 27,Core,79.76,50.2,81.0,595864
+FRA028,Fraud feature 28,Growth,78.83,49.9,79.9,580425
+FRA026,Fraud feature 26,Strategic,76.76,52.0,79.6,531672
+FRA011,Fraud feature 11,Watch,75.78,51.5,80.2,525128
+FRA033,Fraud feature 33,Watch,75.60,54.2,80.8,501884
+FRA003,Fraud feature 3,Watch,74.48,53.3,80.8,494450
+FRA002,Fraud feature 2,Strategic,72.76,52.1,81.2,482107
+FRA012,Fraud feature 12,Core,72.72,51.0,80.7,489003
+FRA034,Fraud feature 34,Strategic,72.16,51.2,80.3,477449
+FRA015,Fraud feature 15,Growth,71.51,51.8,80.3,463624

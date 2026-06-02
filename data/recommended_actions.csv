@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,FRA019,document,33,19.9,Proposed
+ACT0002,FRA013,prioritize,33,23.2,Proposed
+ACT0003,FRA008,prioritize,12,2.8,Ready
+ACT0004,FRA014,document,32,18.8,In Review
+ACT0005,FRA012,escalate,28,14.4,Ready
+ACT0006,FRA001,validate,9,21.4,In Review
+ACT0007,FRA010,monitor,29,10.5,Complete
+ACT0008,FRA021,automate,28,17.7,Proposed
+ACT0009,FRA009,monitor,8,8.4,Proposed
+ACT0010,FRA009,monitor,12,14.4,Proposed
+ACT0011,FRA034,monitor,2,22.7,Ready
+ACT0012,FRA004,escalate,36,17.7,Ready
+ACT0013,FRA012,automate,17,13.6,Complete
+ACT0014,FRA011,prioritize,6,2.4,Proposed
+ACT0015,FRA001,validate,12,7.5,Complete
+ACT0016,FRA015,prioritize,37,9.8,Proposed
+ACT0017,FRA034,monitor,10,14.6,Proposed
+ACT0018,FRA036,prioritize,27,20.5,In Review
+ACT0019,FRA032,escalate,19,4.1,In Review
+ACT0020,FRA030,monitor,41,11.1,Ready
+ACT0021,FRA001,document,4,7.6,Ready
+ACT0022,FRA020,prioritize,32,12.5,Complete
+ACT0023,FRA002,monitor,44,5.7,Complete
+ACT0024,FRA019,monitor,29,9.5,Proposed
+ACT0025,FRA003,monitor,9,12.5,In Review
+ACT0026,FRA017,prioritize,30,3.4,Complete
+ACT0027,FRA030,monitor,11,13.8,Complete
+ACT0028,FRA010,validate,21,3.3,In Review
+ACT0029,FRA013,validate,5,4.3,Ready
+ACT0030,FRA014,prioritize,39,14.6,Ready
+ACT0031,FRA030,automate,20,3.8,In Review
+ACT0032,FRA031,monitor,34,22.6,In Review
+ACT0033,FRA029,escalate,38,23.6,Proposed
+ACT0034,FRA030,prioritize,15,9.7,Ready
+ACT0035,FRA031,monitor,32,9.9,Ready
+ACT0036,FRA003,monitor,37,4.2,In Review
+ACT0037,FRA015,document,5,7.5,In Review
+ACT0038,FRA001,prioritize,4,6.9,Complete
+ACT0039,FRA011,document,18,14.7,In Review
+ACT0040,FRA004,escalate,2,11.6,In Review
+ACT0041,FRA036,automate,14,5.8,Complete
+ACT0042,FRA015,validate,15,18.8,Proposed
+ACT0043,FRA018,monitor,3,16.3,Ready
+ACT0044,FRA034,prioritize,33,23.6,Complete
+ACT0045,FRA031,document,9,5.5,Proposed
+ACT0046,FRA005,escalate,4,11.8,Complete
+ACT0047,FRA025,monitor,10,14.3,Ready
+ACT0048,FRA035,automate,32,13.9,Complete
+ACT0049,FRA018,document,44,18.3,Proposed
+ACT0050,FRA001,escalate,35,17.5,Proposed
+ACT0051,FRA022,escalate,38,11.3,Proposed
+ACT0052,FRA013,automate,5,17.4,In Review
+ACT0053,FRA024,prioritize,9,15.7,Ready
+ACT0054,FRA028,escalate,28,5.9,Complete
+ACT0055,FRA008,automate,17,2.2,Proposed
+ACT0056,FRA033,escalate,4,15.1,Complete
+ACT0057,FRA034,escalate,18,3.8,Complete
+ACT0058,FRA004,escalate,10,16.1,In Review
+ACT0059,FRA012,validate,21,16.6,Proposed
+ACT0060,FRA032,validate,10,5.4,Complete
+ACT0061,FRA009,document,14,10.1,In Review
+ACT0062,FRA016,prioritize,16,10.9,Proposed
+ACT0063,FRA020,escalate,21,19.3,Complete
+ACT0064,FRA015,escalate,23,14.6,Complete
+ACT0065,FRA020,document,32,21.6,Proposed
+ACT0066,FRA001,prioritize,34,5.4,Ready
+ACT0067,FRA021,monitor,41,11.1,Ready
+ACT0068,FRA001,validate,13,9.1,Complete
+ACT0069,FRA027,validate,44,7.1,Complete
+ACT0070,FRA036,validate,15,15.1,Proposed
+ACT0071,FRA036,validate,13,12.8,Proposed
+ACT0072,FRA036,validate,22,22.3,In Review
+ACT0073,FRA020,document,43,10.9,Complete
+ACT0074,FRA013,validate,32,7.8,Complete
+ACT0075,FRA020,escalate,40,22.1,In Review
+ACT0076,FRA026,validate,16,7.6,Complete
+ACT0077,FRA029,validate,23,21.1,Ready
+ACT0078,FRA035,document,7,12.0,In Review
+ACT0079,FRA022,document,19,10.9,Proposed
+ACT0080,FRA018,validate,34,6.5,Proposed
+ACT0081,FRA024,prioritize,28,4.8,Ready
+ACT0082,FRA012,automate,40,4.1,Complete
+ACT0083,FRA032,automate,21,20.1,In Review
+ACT0084,FRA005,automate,43,20.9,Complete
+ACT0085,FRA018,automate,44,3.2,Proposed
+ACT0086,FRA019,monitor,34,23.8,In Review
+ACT0087,FRA004,escalate,11,12.5,Proposed
+ACT0088,FRA008,automate,12,14.2,Complete
+ACT0089,FRA006,validate,40,5.7,In Review
+ACT0090,FRA012,validate,2,20.7,Ready
+ACT0091,FRA029,automate,15,12.8,Complete
+ACT0092,FRA014,escalate,21,13.6,Ready
+ACT0093,FRA025,escalate,41,14.0,In Review
+ACT0094,FRA033,monitor,29,21.6,Complete
+ACT0095,FRA023,validate,32,10.4,In Review
+ACT0096,FRA016,automate,28,22.8,Ready
+ACT0097,FRA033,prioritize,18,4.7,Proposed
+ACT0098,FRA012,document,16,3.9,Proposed
+ACT0099,FRA032,prioritize,22,8.6,Ready
+ACT0100,FRA019,prioritize,20,14.1,Proposed
+ACT0101,FRA024,prioritize,39,12.7,Ready
+ACT0102,FRA023,escalate,29,6.7,In Review
+ACT0103,FRA003,validate,15,16.3,Proposed
+ACT0104,FRA020,monitor,11,7.7,Ready
+ACT0105,FRA036,monitor,35,13.3,Ready
+ACT0106,FRA021,escalate,10,9.2,Complete
+ACT0107,FRA027,validate,7,3.3,Ready
+ACT0108,FRA012,validate,18,9.8,Ready
+ACT0109,FRA001,document,14,10.5,Ready
+ACT0110,FRA032,validate,17,10.2,In Review
+ACT0111,FRA024,validate,18,20.5,In Review
+ACT0112,FRA027,escalate,33,6.2,Complete
+ACT0113,FRA021,monitor,11,20.1,In Review
+ACT0114,FRA004,monitor,36,22.8,Complete
+ACT0115,FRA021,validate,30,12.4,Complete
+ACT0116,FRA012,monitor,16,14.0,Complete
+ACT0117,FRA035,monitor,10,16.5,In Review
+ACT0118,FRA033,document,5,12.7,Proposed
+ACT0119,FRA032,prioritize,26,19.0,Complete
+ACT0120,FRA011,validate,10,23.2,Proposed
+ACT0121,FRA003,document,28,2.6,Ready
+ACT0122,FRA023,document,34,11.1,In Review
+ACT0123,FRA017,escalate,19,16.7,Proposed
+ACT0124,FRA031,automate,20,19.5,Complete
+ACT0125,FRA033,validate,20,18.5,In Review
+ACT0126,FRA022,validate,14,23.4,In Review
+ACT0127,FRA020,monitor,43,20.9,Ready
+ACT0128,FRA015,document,40,19.8,Complete
+ACT0129,FRA018,escalate,25,19.1,In Review
+ACT0130,FRA008,prioritize,5,19.7,Ready
+ACT0131,FRA015,document,12,18.9,Ready
+ACT0132,FRA006,prioritize,32,12.5,Ready
+ACT0133,FRA008,validate,42,18.7,Ready
+ACT0134,FRA001,validate,34,13.0,In Review
+ACT0135,FRA021,document,4,12.1,Ready
+ACT0136,FRA021,prioritize,24,9.6,Complete
+ACT0137,FRA014,automate,17,3.0,In Review
+ACT0138,FRA004,document,35,16.5,Complete
+ACT0139,FRA010,automate,39,14.3,Complete
+ACT0140,FRA017,validate,3,5.9,Complete
+ACT0141,FRA020,validate,39,17.6,Complete
+ACT0142,FRA032,escalate,12,7.3,Proposed
+ACT0143,FRA018,monitor,26,8.6,In Review
+ACT0144,FRA016,monitor,4,16.9,In Review
+ACT0145,FRA031,automate,24,11.5,Complete
+ACT0146,FRA022,monitor,9,5.3,Ready
+ACT0147,FRA021,document,11,6.3,Complete
+ACT0148,FRA015,prioritize,32,23.9,Proposed
+ACT0149,FRA011,monitor,9,9.0,Complete
+ACT0150,FRA017,automate,23,11.6,Ready
+ACT0151,FRA033,monitor,41,2.1,Proposed
+ACT0152,FRA016,escalate,4,10.5,Proposed
+ACT0153,FRA034,document,21,23.2,Complete
+ACT0154,FRA007,automate,17,13.6,Ready
+ACT0155,FRA002,document,4,23.6,Complete
+ACT0156,FRA005,automate,32,16.2,Proposed
+ACT0157,FRA012,document,21,9.8,In Review
+ACT0158,FRA008,document,13,8.1,Proposed
+ACT0159,FRA024,document,39,15.4,Ready
+ACT0160,FRA031,monitor,38,7.8,Ready
+ACT0161,FRA015,document,23,12.3,Proposed
+ACT0162,FRA011,prioritize,33,22.3,Ready
+ACT0163,FRA031,document,13,6.4,Complete
+ACT0164,FRA026,escalate,19,10.2,Ready
+ACT0165,FRA009,escalate,17,14.2,In Review
+ACT0166,FRA021,validate,17,3.7,Proposed
+ACT0167,FRA030,validate,22,6.5,Proposed
+ACT0168,FRA014,prioritize,37,22.3,Complete
+ACT0169,FRA028,validate,20,14.2,In Review
+ACT0170,FRA025,monitor,34,11.5,Complete
+ACT0171,FRA034,automate,8,2.4,In Review
+ACT0172,FRA022,prioritize,36,17.6,In Review
+ACT0173,FRA026,escalate,37,4.3,Complete
+ACT0174,FRA030,automate,35,19.4,Proposed
+ACT0175,FRA023,document,16,15.7,Complete
+ACT0176,FRA012,escalate,33,5.7,Complete
+ACT0177,FRA019,prioritize,36,3.9,Complete
+ACT0178,FRA011,validate,18,14.0,Complete
+ACT0179,FRA033,validate,44,11.8,Ready
+ACT0180,FRA004,document,26,2.4,Complete
+ACT0181,FRA012,monitor,11,16.7,Proposed
+ACT0182,FRA004,escalate,3,20.1,In Review
+ACT0183,FRA001,prioritize,12,5.5,Proposed
+ACT0184,FRA017,document,5,6.9,Ready
+ACT0185,FRA001,validate,19,8.2,In Review
+ACT0186,FRA027,prioritize,42,20.3,Ready
+ACT0187,FRA031,validate,14,10.1,In Review
+ACT0188,FRA029,monitor,14,20.5,In Review
+ACT0189,FRA020,automate,5,2.3,Complete
+ACT0190,FRA011,automate,6,5.3,In Review
+ACT0191,FRA005,monitor,5,10.8,Ready
+ACT0192,FRA010,validate,26,17.8,Proposed
+ACT0193,FRA007,automate,6,9.4,Proposed
+ACT0194,FRA013,automate,40,2.1,In Review
+ACT0195,FRA001,monitor,36,15.9,In Review
+ACT0196,FRA013,prioritize,28,3.9,Proposed
+ACT0197,FRA006,prioritize,3,5.4,Ready
+ACT0198,FRA007,prioritize,8,19.1,Proposed
+ACT0199,FRA019,monitor,44,3.8,In Review
+ACT0200,FRA029,validate,34,14.0,In Review
+ACT0201,FRA002,escalate,33,15.5,Ready
+ACT0202,FRA024,automate,31,7.8,Proposed
+ACT0203,FRA004,monitor,23,6.2,Ready
+ACT0204,FRA036,validate,29,2.1,Ready
+ACT0205,FRA034,monitor,8,4.2,Proposed
+ACT0206,FRA018,validate,25,12.2,Proposed
+ACT0207,FRA014,document,4,2.5,Ready
+ACT0208,FRA008,validate,23,12.9,Proposed
+ACT0209,FRA004,prioritize,43,11.3,In Review
+ACT0210,FRA027,escalate,29,22.3,In Review
+ACT0211,FRA022,monitor,8,9.0,In Review
+ACT0212,FRA013,monitor,12,2.0,Ready
+ACT0213,FRA024,validate,18,4.7,Ready
+ACT0214,FRA004,validate,28,19.9,Complete
+ACT0215,FRA011,validate,40,4.6,Complete
+ACT0216,FRA026,prioritize,30,17.4,In Review
+ACT0217,FRA016,escalate,25,9.1,Ready
+ACT0218,FRA027,escalate,2,11.2,Proposed
+ACT0219,FRA030,validate,36,21.7,Complete
+ACT0220,FRA008,validate,25,7.2,Proposed
